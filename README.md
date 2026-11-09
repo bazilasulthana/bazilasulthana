@@ -3,7 +3,7 @@
 🎓 MCA Student | Aspiring Software Developer
 
 ## About Me
-- Currently pursuing MCA.
+- pursuing MCA.
 - Interested in Software Development and Artificial Intelligence.
 - Learning Python, Java, SQL and Web Technologies.
 - Exploring AI tools and building practical projects.
@@ -11,7 +11,7 @@
 ## Technical Skills
 - Programming: Python, Java, C
 - Database: SQL
-- Web: HTML, CSS, JavaScript, TypeScript
+- Web: HTML, CSS,
 - Tools: GitHub, Google Colab
 - AI Tools: ChatGPT, Gemini, Claude
 
