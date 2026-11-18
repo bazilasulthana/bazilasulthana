@@ -1,6 +1,6 @@
 # Hi, I'm Bazila Sulthana 👋
 
-🎓 MCA Student | Aspiring Software Developer
+🎓 MCA Student | Aspiring Software Tester 
 
 ## About Me
 - pursuing MCA.
