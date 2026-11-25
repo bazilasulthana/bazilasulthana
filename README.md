@@ -1,10 +1,10 @@
 # Hi, I'm Bazila Sulthana 👋
 
-🎓 MCA Student | Aspiring Software Tester 
+🎓 MCA Student | Aspiring Database Developer
 
 ## About Me
 - pursuing MCA.
-- Interested in Software Development and Artificial Intelligence.
+- Interested in Database Development and Artificial Intelligence.
 - Learning Python, Java, SQL and Web Technologies.
 - Exploring AI tools and building practical projects.
 
