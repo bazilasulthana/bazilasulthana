@@ -3,10 +3,13 @@
 🎓 MCA Student | Aspiring Software Professional 
 
 ## About Me
-*🎓 Pursuing Master of Computer Applications (MCA).
-*💻 Interested in Software Development, Database Management and Python Programming.
-*🌱 Continuously learning new technologies and improving my technical skills.
-*🚀 Interested in building practical projects and solving real-world problems.
+•🎓 Pursuing Master of Computer Applications (MCA).
+
+•💻 Interested in Software Development, Database Management and Python Programming.
+
+•🌱 Continuously learning new technologies and improving my technical skills.
+
+•🚀 Interested in building practical projects and solving real-world problems.
   
 
 ## Technical Skills
