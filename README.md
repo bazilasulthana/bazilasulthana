@@ -1,12 +1,13 @@
 # Hi, I'm Bazila Sulthana 👋
 
-🎓 MCA Student | Aspiring Database Developer
+🎓 MCA Student | Aspiring Software Professional 
 
 ## About Me
-- pursuing MCA.
-- Interested in Database Development and Artificial Intelligence.
-- Learning Python, Java, SQL and Web Technologies.
-- Exploring AI tools and building practical projects.
+*🎓 Pursuing Master of Computer Applications (MCA).
+*💻 Interested in Software Development, Database Management and Python Programming.
+*🌱 Continuously learning new technologies and improving my technical skills.
+*🚀 Interested in building practical projects and solving real-world problems.
+  
 
 ## Technical Skills
 - Programming: Python, Java, C
@@ -22,13 +23,18 @@
 - Used Python, Pandas and Scikit-learn.
 - [View Project](https://github.com/bazilasulthana/sales-prediction-using-machine-learning)
 
+### 2. AI-Powered PDF Chatbot
+- Developed a chatbot that answers questions from PDF documents.
+- Used Python and Google Gemini.
+- [View Project](https://github.com/bazilasulthana/AI-powered-pdf-chatbot)
+
 ## Education
 - MCA – Nirmala College (Autonomous), Muvattupuzha
 - BCA – Ilahia College of Arts and Science
 
 ## Connect With Me
-- GitHub: https://github.com/bazilasulthana
-- Email: bazilasulthana04@gmail.com
+-GitHub: https://github.com/bazilasulthana
+-LinkedIn: https://www.linkedin.com/in/bazila-sulthana-2036923a6
 
 <!--
 **bazilasulthana/bazilasulthana** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
